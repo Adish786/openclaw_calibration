@@ -1,0 +1,41 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+pytest-cache-files-*/
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+pytest-cache-files-*/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+
+# Generated data and outputs
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+data/models/*
+!data/models/README.md
+data/language/*
+!data/language/README.md
+
+# Local notebooks state
+.ipynb_checkpoints/

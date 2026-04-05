@@ -1,0 +1,14 @@
+pandas==2.0.3
+numpy==1.24.3
+scikit-learn==1.3.0
+spacy==3.6.1             # for legal text NER (extract obligations)
+transformers==4.31.0     # MarianMT for translation
+whisper==1.1.10
+edge-tts==6.1.9
+playwright==1.36.0
+schedule==1.2.0
+pywhatkit==5.4          # WhatsApp automation (alter ego)
+python-dotenv==1.0.0
+jinja2==3.1.2
+sounddevice==0.4.6
+librosa==0.10.0         # audio feature extraction
